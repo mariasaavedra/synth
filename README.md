@@ -1,7 +1,8 @@
 
-# Cloud Piano
+# Cloud Synth
 
 A browser-based polyphonic piano with a reactive cloud mesh.  
+
 Built with **Tone.js** for audio and **React Three Fiber** for visuals.
 
 This project is intentionally simple: play notes → hear sound → see sound.
